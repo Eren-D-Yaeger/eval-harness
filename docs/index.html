@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EvalHarness — AI OPENBUILD ($150)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="head">
+      <div>
+        <div class="tags"><span class="tg tg-acc">AI OPENBUILD ($150)</span><span class="tg">JAVA 17 PARETO AUDITOR</span></div>
+        <h1>EvalHarness</h1>
+        <p class="sub">Deterministic accuracy-vs-latency/cost Pareto frontier evaluator that automatically prunes dominated bloated models before production promotion.</p>
+      </div>
+      <div class="kpis">
+        <div class="k"><span class="kl">Frontier Models</span><strong class="kv" id="k1">—</strong></div>
+        <div class="k"><span class="kl">Dominated Pruned</span><strong class="kv" id="k2">—</strong></div>
+        <div class="k"><span class="kl">Gate Verdict</span><strong class="kv" id="k3">—</strong></div>
+      </div>
+    </header>
+    <section class="ctrl" id="ctrl-panel">
+      <button class="btn active" id="b-front">Compute 3D Pareto Frontier (Prune Dominated)</button>
+      <button class="btn" id="b-reg">Simulate Latency Regression (+180ms)</button>
+    </section>
+    <section class="card" id="main-panel">
+      <h2>Deterministic Audit &amp; Verification Output</h2>
+      <div id="rows" class="rows"></div>
+    </section>
+  </div>
+  <script src="dist/main.js"></script>
+</body>
+</html>
