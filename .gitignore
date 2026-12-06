@@ -3,3 +3,7 @@ __pycache__/
 core/*.exe
 java/*.class
 media/*.mp4
+
+_consult/
+.pytest_cache/
+
